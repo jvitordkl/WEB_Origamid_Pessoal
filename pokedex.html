@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex</title>
+  <link rel="stylesheet" href="css/pokedex.css">
+</head>
+
+<body>
+  <header class="cabecalho">
+    <div class="logo">
+      <img src="/img/icons/000.png" alt="Logo Pokemon">
+    </div>
+
+    <div class="navegacao">
+      <a href="Index.html" class="botao-nav ativo"><strong>Pokédex</strong></a>
+      <a href="treinadores.html" class="botao-nav ativo"><strong>Treinadores</strong></a>
+    </div>
+  </header>
+
+  <div class="pagina">
+    <main class="conteudo">
+      <div class="seletor-pokemon">
+        <button type="button" class="botao-seta">
+          <img src="img/icons/seta-pequena-esquerda.png" alt="">
+        </button>
+        <h1><strong>Bubasaur</strong></h1>
+        <button type="button" class="botao-seta">
+          <img src="img/icons/seta-pequena-direita.png" alt="Botão para o próximo pokémon">
+        </button>
+      </div>
+
+      <section class="painel">
+        <div class="colunas_duplas">
+          <section class="cartao imagem-pokemon">
+            <img class="pokemon-principal" src="/img/pokemons/001.png" alt="Imagem do Bubasaur">
+            <div class="tipos">
+              <span class="tipo1">Planta</span>
+              <span class="tipo2">Venenoso</span>
+            </div>
+          </section>
+
+          <section class="cartao estatisticas">
+            <h2>Atributos base</h2>
+            <div class="grade-estatisticas">
+              <div class="organizar">
+                <span>HP</span><strong>45</strong>
+              </div>
+              <div class="organizar">
+                <span>Ataque</span><strong>49</strong>
+              </div>
+              <div class="organizar">
+                <span>Defesa</span><strong>49</strong>
+              </div>
+              <div class="organizar">
+                <span>S. Ataque</span><strong>65</strong>
+              </div>
+              <div class="organizar">
+                <span>S. Defesa</span><strong>65</strong>
+              </div>
+              <div class="organizar">
+                <span>Velocidade</span><strong>45</strong>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <section class="cartao evolucao">
+          <h2>Evolução</h2>
+          <div class="linha-evolucao">
+            <img src="/img/pokemons/001.png" alt="Primeira evolução">
+            <span class="separador-evolucao">></span>
+            <img src="/img/pokemons/002.png" alt="Segunda evolução">
+            <span class="separador-evolucao">></span>
+            <img src="/img/pokemons/003.png" alt="Terceira evolução">
+          </div>
+        </section>
+
+        <div class="colunas_duplas">
+          <section class="cartao descricao">
+            <h2>Descrição</h2>
+            <p>Bulbasaur (#0001) é um Pokémon dos tipos Planta e Veneno, conhecido como o Pokémon Semente. Ele nasce com uma semente nas costas que cresce conforme seu corpo se desenvolve, usando os nutrientes armazenados nela para crescer.</p>
+          </section>
+
+          <section class="cartao informacoes">
+            <div class="organizar">
+              <span>Altura</span><strong>0.7 m</strong>
+            </div>
+            <div class="organizar">
+              <span>Peso</span><strong>6.9 kg</strong>
+            </div>
+            <div class="organizar">
+              <span>Categegoria</span><strong>Seed</strong>
+            </div>
+            <div class="organizar">
+              <span>Habilidade</span><strong>Overgrow</strong>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+
+</html>
