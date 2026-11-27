@@ -1,3 +1,8 @@
+html {
+  @import url("https://fonts.cdnfonts.com/css/pokemon-solid");
+  font-family: "Pokemon Solid", sans-serif;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -10,11 +15,11 @@ body {
   min-height: 760px;
   margin: 0 auto;
   border: 2px solid #777;
-  background: wheat;
+  background-color: rgba(200, 200, 200, 0.2);
 }
 
 .cabecalho {
-  min-height: 88px;
+  height: 88px;
   display: flex;
   align-items: center;
   gap: 24px;
@@ -24,7 +29,7 @@ body {
 }
 
 .logo {
-  width: 10%;
+  width: 192px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -34,6 +39,7 @@ body {
 .logo img {
   max-width: 100%;
   max-height: 100%;
+  box-shadow: none;
 }
 
 .navegacao {
@@ -50,7 +56,6 @@ body {
   text-decoration: none;
   cursor: pointer;
 }
-
 .botao-nav:hover {
   color: blue;
 }
@@ -72,6 +77,7 @@ body {
   margin: 0;
   font-size: 21px;
   text-transform: uppercase;
+  color: gold;
 }
 
 .botao-seta {
@@ -136,28 +142,22 @@ body {
   display: flex;
   justify-content: center;
   gap: 12px;
+  margin-top: 20px;
+  margin-bottom: 20px;
 }
 
-.tipo1 {
+.tipo{
+  border: 1px solid rgba(0, 0, 0, 0.5);
   width: 82px;
   padding: 5px 12px;
-  border: 1px solid #0F4D0F;
-  background-color: #5CE65C;
   border-radius: 9px;
   text-align: center;
   font-size: 13px;
   text-transform: uppercase;
 }
-.tipo2 {
-  width: 82px;
-  padding: 5px 12px;
-  border: 1px solid #4C007D;
-  background-color: #BC4ED8;
-  border-radius: 9px;
-  text-align: center;
-  font-size: 13px;
-  text-transform: uppercase;
-}
+
+.tipo-planta { background: #5CE65C; }
+.tipo-venenoso { background: #BC4ED8; }
 
 .estatisticas {
   height: auto;
@@ -188,6 +188,7 @@ body {
 
 .organizar span{
   text-transform: uppercase;
+  color: purple;
 }
 
 .evolucao {

@@ -16,30 +16,46 @@
     </div>
 
     <div class="navegacao">
-      <a href="Index.html" class="botao-nav ativo"><strong>Pokédex</strong></a>
-      <a href="treinadores.html" class="botao-nav ativo"><strong>Treinadores</strong></a>
+      <a href="Index.html" class="botao-nav"><strong>Pokédex</strong></a>
+      <a href="treinadores.html" class="botao-nav"><strong>Treinadores</strong></a>
     </div>
   </header>
 
   <div class="pagina">
     <main class="conteudo">
 
-      <section class="filtros">
-        <select name="origem" id="origem">
-          <option value="">Origem</option>
-          <option value="red-blue">Red / Blue</option>
-          <option value="gold-silver">Gold / Silver</option>
-          <option value="sword-shield">Sword / Shield</option>
-          <option value="anime">Anime</option>
-        </select>
-
-        <select name="rota" id="rota">
-          <option value="">Rota</option>
-          <option value="red-blue">Rota 1</option>
-          <option value="gold-silver">Rota 2</option>
-          <option value="sword-shield">Rota 3</option>
-          <option value="anime">Rota 4</option>
-        </select>
+      <section class="filtros-pokemon">
+        <div class="campo-pesquisa">
+          <label>Pesquisar por nome</label>
+          <input type="search" id="pesquisaPokemon">
+        </div>
+        <div class="campo-filtro">
+          <label>Origem</label>
+          <select>
+            <option value="">Todos</option>
+            <option>Sword/Shield</option>
+            <option>Scarlet/Violet</option>
+            <option>Black/White</option>
+            <option>X/Y</option>
+            <option>Legends ZA</option>
+          </select>
+        </div>
+        <div class="campo-filtro">
+          <label>Rota</label>
+          <select>
+            <option value="">Todas</option>
+            <option value="1">rota 1</option>
+            <option value="2">Rota 2</option>
+            <option value="3">Rota 3</option>
+            <option value="4">Rota 4</option>
+            <option value="5">Rota 5</option>
+            <option value="6">Rota 6</option>
+            <option value="7">Rota 7</option>
+            <option value="8">Rota 8</option>
+            <option value="9">Rota 9</option>
+          </select>
+        </div>
+        <button type="button" id="limparFiltros">Limpar filtros</button>
       </section>
 
       <section class="grade-treinadores">

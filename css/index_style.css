@@ -1,30 +1,71 @@
 html {
-  background-color: #111;
-  margin-top: 0px;
   @import url("https://fonts.cdnfonts.com/css/pokemon-solid");
   font-family: "Pokemon Solid", sans-serif;
 }
 
 body {
-  padding: 0px;
-  margin: 0px;
+  width: 100%;
+  margin: 0;
+  height: auto;
+  padding: 0;
+  background-color: #263f38;
 }
 
 p a {
   color: coral;
 }
-
 a {
   text-decoration: none;
   color: gold;
 }
 
-img {
+.card img {
   width: 100%;
   box-shadow: 7px 7px 15px 2px black;
   border-radius: 65px;
 }
 
+.cabecalho {
+  height: 88px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 18px;
+  border-bottom: 2px #999;
+  background-color: #b81414;
+}
+
+.logo {
+  width: 192px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+
+.logo img {
+  max-width: 100%;
+  max-height: 100%;
+  box-shadow: none;
+}
+
+.navegacao {
+  width: 80%;
+  display: flex;
+  justify-content: center;
+}
+
+.botao-nav {
+  display: inline-block;
+  padding: 10px 20px;
+  color: black;
+  font-size: 30px ;
+  text-decoration: none;
+  cursor: pointer;
+}
+.botao-nav:hover {
+  color: blue;
+}
 #pokemonList {
   background-color: rgba(200, 200, 200, 0.2);
   width: 96%;
@@ -32,12 +73,7 @@ img {
   padding-top: 10px;
   border-radius: 5px;
 }
-.imgLogo {
-  width: 60%;
-  margin: 0%;
-  margin-left: 20%;
-  padding: 0px;
-}
+
 .Titulo_Card {
   color: white;
   text-align: center;
@@ -63,3 +99,82 @@ img {
   margin-left: 20%;
   color: rgba (255, 255, 255, 0);
 }
+
+.tipos {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.tipo{
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  width: 82px;
+  padding: 5px 12px;
+  border-radius: 9px;
+  text-align: center;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.tipo-planta { background: #5CE65C; }
+.tipo-venenoso { background: #BC4ED8; }
+.tipo-fogo { background: #EE8130; }
+.tipo-voador { background: #A98FF3; }
+.tipo-agua { background: #6390F0; }
+.tipo-inseto { background: #A6B91A; }
+.tipo-normal { background: #A8A77A; }
+
+.filtros-pokemon {
+  width: 70%;
+  margin: 18px auto 8px;
+  padding: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: center;
+  gap: 14px;
+  box-sizing: border-box;
+  border: 2px solid rgba(255, 215, 0, 0.7);
+  border-radius: 10px;
+  background-color: rgba(38, 63, 56, 0.5);
+}
+
+.campo-pesquisa, .campo-filtro {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo-pesquisa { flex: 1 1 230px; }
+.campo-filtro { flex: 1 1 125px; }
+
+.filtros-pokemon label {
+  color: white;
+  font-size: 14px;
+}
+
+.filtros-pokemon input, .filtros-pokemon select {
+  width: 100%;
+  height: 40px;
+  padding: 8px 10px;
+  box-sizing: border-box;
+  border: 1px solid #777;
+  border-radius: 6px;
+  background: #fafafa;
+  color: #222;
+}
+
+#limparFiltros {
+  height: 40px;
+  padding: 8px 14px;
+  border: 1px solid gold;
+  border-radius: 6px;
+  background: #b81414;
+  color: white;
+  cursor: pointer;
+}
+
+#limparFiltros:hover { background: #8f1010; }

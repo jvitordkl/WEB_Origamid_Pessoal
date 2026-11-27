@@ -8,17 +8,103 @@
 </head>
 
 <body>
-  <div class="imgLogo">
-    <img src="/img/icons/000.png" alt="Logo pokemon">
-  </div>
+  <header class="cabecalho">
+    <div class="logo">
+      <img src="/img/icons/000.png" alt="Logo Pokemon">
+    </div>
+
+    <div class="navegacao">
+      <a href="Index.html" class="botao-nav"><strong>Pokédex</strong></a>
+      <a href="treinadores.html" class="botao-nav"><strong>Treinadores</strong></a>
+    </div>
+  </header>
+
   <main id="pokemonList">
+
+    <section class="filtros-pokemon">
+      <div class="campo-pesquisa">
+        <label>Pesquisar por nome</label>
+        <input type="search" id="pesquisaPokemon">
+      </div>
+      <div class="campo-filtro">
+        <label>Tipo 1</label>
+        <select>
+          <option value="">Todos</option>
+          <option>Normal</option>
+          <option>Fogo</option>
+          <option>Água</option>
+          <option>Elétrico</option>
+          <option>Planta</option>
+          <option>Gelo</option>
+          <option>Lutador</option>
+          <option>Venenoso</option>
+          <option>Terra</option>
+          <option>Voador</option>
+          <option>Psíquico</option>
+          <option>Inseto</option>
+          <option>Pedra</option>
+          <option>Fantasma</option>
+          <option>Dragão</option>
+          <option>Sombrio</option>
+          <option>Aço</option>
+          <option>Fada</option>
+        </select>
+      </div>
+      <div class="campo-filtro">
+        <label>Tipo 2</label>
+        <select>
+          <option value="">Todos</option>
+          <option>Normal</option>
+          <option>Fogo</option>
+          <option>Água</option>
+          <option>Elétrico</option>
+          <option>Planta</option>
+          <option>Gelo</option>
+          <option>Lutador</option>
+          <option>Venenoso</option>
+          <option>Terra</option>
+          <option>Voador</option>
+          <option>Psíquico</option>
+          <option>Inseto</option>
+          <option>Pedra</option>
+          <option>Fantasma</option>
+          <option>Dragão</option>
+          <option>Sombrio</option>
+          <option>Aço</option>
+          <option>Fada</option>
+        </select>
+      </div>
+      <div class="campo-filtro">
+        <label>Geração</label>
+        <select>
+          <option value="">Todas</option>
+          <option value="1">1ª geração</option>
+          <option value="2">2ª geração</option>
+          <option value="3">3ª geração</option>
+          <option value="4">4ª geração</option>
+          <option value="5">5ª geração</option>
+          <option value="6">6ª geração</option>
+          <option value="7">7ª geração</option>
+          <option value="8">8ª geração</option>
+          <option value="9">9ª geração</option>
+        </select>
+      </div>
+      <button type="button" id="limparFiltros">Limpar filtros</button>
+    </section>
+
     <div class="organizacaoGrid">
       <article class="card">
+
         <h3 class="Titulo_Card">Bulbasaur</h3>
         <div class="imagem_card">
-          <img src="/img/pokemons/001.png" alt="Bulbasaur">
+          <a href="pokedex.html">
+            <img src="/img/pokemons/001.png" alt="Bulbasaur">
+          </a>
         </div>
-        <p><a href="/">Bubassauro</a> é o pokemon de ID 1</p>
+        <div class="tipos">
+          <span class="tipo tipo-planta">Planta</span>
+          <span class="tipo tipo-venenoso">Venenoso</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/bulbasaur">Ver na Pokedex Oficial</a>
       </article>
 
@@ -27,7 +113,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/002.png" alt="Ivysaur">
         </div>
-        <p><a href="/">Ivysaur</a> é o pokemon de ID 2</p>
+        <div class="tipos">
+          <span class="tipo tipo-planta">Planta</span>
+          <span class="tipo tipo-venenoso">Venenoso</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/ivysaur">Ver na Pokedex Oficial</a>
       </article>
 
@@ -36,7 +125,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/003.png" alt="Venusaur">
         </div>
-        <p><a href="/">Venusaur</a> é o pokemon de ID 3</p>
+        <div class="tipos">
+          <span class="tipo tipo-planta">Planta</span>
+          <span class="tipo tipo-venenoso">Venenoso</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/venusaur">Ver na Pokedex Oficial</a>
       </article>
 
@@ -45,7 +137,9 @@
         <div class="imagem_card">
           <img src="/img/pokemons/004.png" alt="Charmander">
         </div>
-        <p><a href="/">Charmander</a> é o pokemon de ID 4</p>
+        <div class="tipos">
+          <span class="tipo tipo-fogo">Fogo</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/charmander">Ver na Pokedex Oficial</a>
       </article>
 
@@ -54,7 +148,9 @@
         <div class="imagem_card">
           <img src="/img/pokemons/005.png" alt="Charmeleon">
         </div>
-        <p><a href="/">Charmeleon</a> é o pokemon de ID 5</p>
+        <div class="tipos">
+          <span class="tipo tipo-fogo">Fogo</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/charmeleon">Ver na Pokedex Oficial</a>
       </article>
 
@@ -63,7 +159,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/006.png" alt="Charizard">
         </div>
-        <p><a href="/">Charizard</a> é o pokemon de ID 6</p>
+        <div class="tipos">
+          <span class="tipo tipo-fogo">Fogo</span>
+          <span class="tipo tipo-voador">Voador</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/charizard">Ver na Pokedex Oficial</a>
       </article>
 
@@ -72,7 +171,9 @@
         <div class="imagem_card">
           <img src="/img/pokemons/007.png" alt="Squirtle">
         </div>
-        <p><a href="/">Squirtle</a> é o pokemon de ID 7</p>
+        <div class="tipos">
+          <span class="tipo tipo-agua">Água</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/squirtle">Ver na Pokedex Oficial</a>
       </article>
 
@@ -81,7 +182,9 @@
         <div class="imagem_card">
           <img src="/img/pokemons/008.png" alt="Wartortle">
         </div>
-        <p><a href="/">Wartortle</a> é o pokemon de ID 8</p>
+        <div class="tipos">
+          <span class="tipo tipo-agua">Água</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/wartortle">Ver na Pokedex Oficial</a>
       </article>
 
@@ -90,7 +193,9 @@
         <div class="imagem_card">
           <img src="/img/pokemons/009.png" alt="Blastoise">
         </div>
-        <p><a href="/">Blastoise</a> é o pokemon de ID 9</p>
+        <div class="tipos">
+          <span class="tipo tipo-agua">Água</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/blastoise">Ver na Pokedex Oficial</a>
       </article>
 
@@ -99,7 +204,9 @@
         <div class="imagem_card">
           <img src="/img/pokemons/010.png" alt="Caterpie">
         </div>
-        <p><a href="/">Caterpie</a> é o pokemon de ID 10</p>
+        <div class="tipos">
+          <span class="tipo tipo-inseto">Inseto</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/caterpie">Ver na Pokedex Oficial</a>
       </article>
 
@@ -108,7 +215,9 @@
         <div class="imagem_card">
           <img src="/img/pokemons/011.png" alt="Metapod">
         </div>
-        <p><a href="/">Metapod</a> é o pokemon de ID 11</p>
+        <div class="tipos">
+          <span class="tipo tipo-inseto">Inseto</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/metapod">Ver na Pokedex Oficial</a>
       </article>
 
@@ -117,7 +226,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/012.png" alt="Butterfree">
         </div>
-        <p><a href="/">Butterfree</a> é o pokemon de ID 12</p>
+        <div class="tipos">
+          <span class="tipo tipo-inseto">Inseto</span>
+          <span class="tipo tipo-voador">Voador</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/butterfree">Ver na Pokedex Oficial</a>
       </article>
       <article class="card">
@@ -125,7 +237,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/013.png" alt="Weedle">
         </div>
-        <p><a href="/">Weedle</a> é o pokemon de ID 13</p>
+        <div class="tipos">
+          <span class="tipo tipo-inseto">Inseto</span>
+          <span class="tipo tipo-venenoso">Venenoso</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/weedle">Ver na Pokedex Oficial</a>
       </article>
 
@@ -134,7 +249,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/014.png" alt="Kakuna">
         </div>
-        <p><a href="/">Kakuna</a> é o pokemon de ID 14</p>
+        <div class="tipos">
+          <span class="tipo tipo-inseto">Inseto</span>
+          <span class="tipo tipo-venenoso">Venenoso</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/kakuna">Ver na Pokedex Oficial</a>
       </article>
 
@@ -143,7 +261,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/015.png" alt="Beedril">
         </div>
-        <p><a href="/">Beedril</a> é o pokemon de ID 15</p>
+        <div class="tipos">
+          <span class="tipo tipo-inseto">Inseto</span>
+          <span class="tipo tipo-venenoso">Venenoso</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/beedril">Ver na Pokedex Oficial</a>
       </article>
 
@@ -152,7 +273,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/016.png" alt="Pidgey">
         </div>
-        <p><a href="/">Pidgey</a> é o pokemon de ID 16</p>
+        <div class="tipos">
+          <span class="tipo tipo-normal">Normal</span>
+          <span class="tipo tipo-voador">Voador</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/pidgey">Ver na Pokedex Oficial</a>
       </article>
 
@@ -161,7 +285,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/017.png" alt="Pidgeotto">
         </div>
-        <p><a href="/">Pidgeotto</a> é o pokemon de ID 17</p>
+        <div class="tipos">
+          <span class="tipo tipo-normal">Normal</span>
+          <span class="tipo tipo-voador">Voador</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/pidgeotto">Ver na Pokedex Oficial</a>
       </article>
 
@@ -170,7 +297,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/018.png" alt="Pidgeot">
         </div>
-        <p><a href="/">Pidgeot</a> é o pokemon de ID 18</p>
+        <div class="tipos">
+          <span class="tipo tipo-normal">Normal</span>
+          <span class="tipo tipo-voador">Voador</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/pidgeot">Ver na Pokedex Oficial</a>
       </article>
 
@@ -179,7 +309,9 @@
         <div class="imagem_card">
           <img src="/img/pokemons/019.png" alt="Rattata">
         </div>
-        <p><a href="/">Rattata</a> é o pokemon de ID 19</p>
+        <div class="tipos">
+          <span class="tipo tipo-normal">Normal</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/rattata">Ver na Pokedex Oficial</a>
       </article>
 
@@ -188,7 +320,9 @@
         <div class="imagem_card">
           <img src="/img/pokemons/020.png" alt="Raticate">
         </div>
-        <p><a href="/">Raticate</a> é o pokemon de ID 20</p>
+        <div class="tipos">
+          <span class="tipo tipo-normal">Normal</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/raticate">Ver na Pokedex Oficial</a>
       </article>
 
@@ -197,7 +331,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/021.png" alt="Spearow">
         </div>
-        <p><a href="/">Spearow</a> é o pokemon de ID 21</p>
+        <div class="tipos">
+          <span class="tipo tipo-normal">Normal</span>
+          <span class="tipo tipo-voador">Voador</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/spearow">Ver na Pokedex Oficial</a>
       </article>
 
@@ -206,7 +343,10 @@
         <div class="imagem_card">
           <img src="/img/pokemons/022.png" alt="Fearow">
         </div>
-        <p><a href="/">Fearow</a> é o pokemon de ID 22</p>
+        <div class="tipos">
+          <span class="tipo tipo-normal">Normal</span>
+          <span class="tipo tipo-voador">Voador</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/fearow">Ver na Pokedex Oficial</a>
       </article>
 
@@ -215,7 +355,9 @@
         <div class="imagem_card">
           <img src="/img/pokemons/023.png" alt="Ekans">
         </div>
-        <p><a href="/">Ekans</a> é o pokemon de ID 23</p>
+        <div class="tipos">
+          <span class="tipo tipo-venenoso">Venenoso</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/ekans">Ver na Pokedex Oficial</a>
       </article>
 
@@ -224,7 +366,9 @@
         <div class="imagem_card">
           <img src="/img/pokemons/024.png" alt="Arbok">
         </div>
-        <p><a href="/">Arbok</a> é o pokemon de ID 24</p>
+        <div class="tipos">
+          <span class="tipo tipo-venenoso">Venenoso</span>
+        </div>
         <a href="https://www.pokemon.com/br/pokedex/arbok">Ver na Pokedex Oficial</a>
       </article>
     </div>
